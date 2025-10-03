@@ -1,5 +1,6 @@
 package application;
 import metier.Compteur;
+
 public class test {
 	public static void main(String[] args) {
 		Compteur c=new Compteur(0);
